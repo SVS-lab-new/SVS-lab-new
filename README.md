@@ -1,6 +1,6 @@
 # Hey, I'm SVS 
 
-I'm a student interested in engineering, physics, space, and technology who desires to truly be one in a million and seeks to go beyond the limits this world has set on us.
+I'm a student fascinated by engineering, physics, space, and technology who aspires to go beyond what this world has to offer.
 
 My curiosity lies at the intersection of physics, engineering, and technology. I enjoy exploring ideas, questioning how things work, and turning what I learn into projects.
 
