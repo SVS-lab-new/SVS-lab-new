@@ -1,8 +1,8 @@
 # Hey, I'm SVS 
 
-I'm a student interested in engineering, physics, space, and technology.
+I'm a student interested in engineering, physics, space, and technology who desires to truly be one in a million and seeks to go beyond the limits this world has set on us.
 
-I enjoy learning how things work and building projects of my own, especially when they involve programming and electronics.
+My curiosity lies at the intersection of physics, engineering, and technology. I enjoy exploring ideas, questioning how things work, and turning what I learn into projects.
 
 ### Currently learning
 - Python
