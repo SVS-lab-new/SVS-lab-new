@@ -13,7 +13,7 @@ My curiosity lies at the intersection of physics, engineering, and technology. I
 ### Projects
 
 - **[Finger-Controlled LEDs](https://github.com/SVS-lab-new/Finger-controlled-led)** — A hand-detection project using Python and Arduino.
-- 
+  
 ### Interests
 - Astrophysics and space exploration
 - Electrical engineering
